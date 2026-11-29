@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**10 solved**  ·  Easy: 7  ·  Medium: 3
+**11 solved**  ·  Easy: 7  ·  Medium: 4
 
-**Languages:** Python (10)
+**Languages:** Python (11)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -17,6 +17,7 @@ problem-solving patterns.
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [Python](easy/0020-valid-parentheses.py) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [Python](medium/0049-group-anagrams.py) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | [Python](easy/0125-valid-palindrome.py) |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | [Python](medium/0128-longest-consecutive-sequence.py) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [Python](easy/0217-contains-duplicate.py) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [Python](medium/0238-product-of-array-except-self.py) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [Python](easy/0242-valid-anagram.py) |
